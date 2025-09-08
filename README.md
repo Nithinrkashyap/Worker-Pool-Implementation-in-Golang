@@ -157,7 +157,7 @@ type WorkerPOOL struct {
 2. Navigate to the project directory
 3. Run the program:
    ```bash
-   go run main.go
+   go run .
    ```
 
 ## 📝 Example Output
